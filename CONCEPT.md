@@ -61,6 +61,8 @@ all bible2-4 content and spinoffs") when the slot arrives.
 fresh at the register above from its bible2 source book,
 verified against that source for event-fidelity; front and
 back matter on the line's pattern; then — and only then — a
-GitHub Release (as *The Holier Bible 2.5*) and full-text
+GitHub Release (as *The Holier Bible 2.5: XTREME Edition* —
+the release title, Robert's ruling, Dec 21, 2026 ~06:11 EST,
+verbatim: "The Holier Bible 2.5: XTREME Edition") and full-text
 publication under the standing directive. Nothing is released
 ahead of completion.

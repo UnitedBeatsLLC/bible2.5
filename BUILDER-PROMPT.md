@@ -142,6 +142,6 @@ intense, dramatic, awesome, inspiring, modern, Bible-y."
    proceeds under the Dec 21, 2026 general authorization when
    the slot arrives.
 5. **Release rule.** On completion — and only on completion —
-   a GitHub Release as *The Holier Bible 2.5* and full-text
+   a GitHub Release as *The Holier Bible 2.5: XTREME Edition* (release title, Robert's ruling, Dec 21, 2026) and full-text
    publication under the standing directive. Nothing is
    released ahead of completion.
