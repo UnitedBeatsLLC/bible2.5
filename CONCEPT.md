@@ -82,3 +82,22 @@ consistent: the primitives are the method carried over from
 bible2; the 1,000× register is the difference. The full
 four-work definition set is recorded in the program registry
 and in each work's own docs.
+
+## Multiplier ruling applied (Dec 21, 2026)
+
+**Multiplier ruling (Robert, Dec 21, 2026 ~06:32 EST, verbatim): "one trillion/10000x same thing in spirit, make it 1,000,000x MORE everywhere"**
+
+Under this ruling, the trillion and the 10000x figures are
+the same thing in spirit (intensity language, per Robert's
+standing multiplier rule), and every stated intensity
+multiplier in the governing definitions rises by a factor
+of 1,000,000. **This work's figure: the definition's 1000x
+now stands at 1,000,000,000x (one billion x)** — and the
+same raised figure applies wherever the 1,000x figure
+stands in this work's records (the scope ruling's register
+spec and this document's register language included). The
+earlier figure remains as written in the ruling and
+definition above, as the path taken; the work's substance —
+fresh generation of the whole of bible2, the register
+descriptions, the floor, the slot, the XTREME Edition title
+— is unchanged, and no built content is touched.
