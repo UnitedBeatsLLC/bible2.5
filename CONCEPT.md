@@ -66,3 +66,19 @@ the release title, Robert's ruling, Dec 21, 2026 ~06:11 EST,
 verbatim: "The Holier Bible 2.5: XTREME Edition") and full-text
 publication under the standing directive. Nothing is released
 ahead of completion.
+
+## Governing canon definition (Robert, Dec 21, 2026)
+
+Robert's governing definition of this work (main chat, Dec 21,
+2026 ~06:23 EST, verbatim): **"bible2.5 = primitives broken
+down and rewrite to be much more 1000x intense, extreme,
+dramatic, and awesome."**
+
+It governs alongside the scope ruling above ("whole bible2
+all books generated at 1000x more extreme, intense, dramatic,
+awesome, inspiring, modern, Bible-y") and the release title
+(*The Holier Bible 2.5: XTREME Edition*) — all three stand
+consistent: the primitives are the method carried over from
+bible2; the 1,000× register is the difference. The full
+four-work definition set is recorded in the program registry
+and in each work's own docs.
