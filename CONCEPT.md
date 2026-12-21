@@ -101,3 +101,17 @@ definition above, as the path taken; the work's substance —
 fresh generation of the whole of bible2, the register
 descriptions, the floor, the slot, the XTREME Edition title
 — is unchanged, and no built content is touched.
+
+## Correction — multiplier figures (Dec 21, 2026)
+
+**Correction (Robert, Dec 21, 2026 ~06:39 EST, verbatim): "no idont want them multiplied again, bible2.5 = 1000x bible3= 10x more (slightly more) bible4 = 1million x more (a LOT more)"**
+
+This correction supersedes the multiplier-ruling
+application above: the raised figure does NOT stand.
+**bible2.5 = 1000x** — the original figure from the scope
+ruling and the governing definition, restored. The brief
+one-billion-x state remains in the section above as the
+path taken, superseded, not erased. The ladder as corrected:
+bible2.5 = 1000x; bible3 = 10x more than bible2.5
+("slightly more"); bible4 = 1,000,000x more than bible3
+("a LOT more"). Substance unchanged; no content touched.
